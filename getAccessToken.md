@@ -2,7 +2,7 @@
 
 getAccessToken -  This will validate the user AppID and fetch access token.
 
-## Get the access token.
+## Get access token
 
 Call the `getAccessToken()` method and it will fetch an `accesstoken` for you from the GS (GetStorify) server.
 
