@@ -10,3 +10,17 @@ getStory - This will fetch stories of the user.
 * page
 * pagelimit
 
+### Fetch specific story
+
+Pass the `storyid` to fetch a specific story.
+
+#### Example
+
+Fetch story having id `gsStory1`.
+
+```php
+$storyResult = $GetStorifyObj->getStory(
+  $storyid = "gsStory1"
+);
+```
+
