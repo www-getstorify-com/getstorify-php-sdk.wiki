@@ -99,3 +99,21 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
 );
 ```
 
+### Fetch group members page wise
+
+By default, each page will hold max 10 records. So, page 1 will return first 10 members of a group. Page 2 will return the next 10 stories and so on.
+
+### Example
+
+Fetching page 1.
+
+```php
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
+  $groupid = "gsGroup1",
+  $memberid = null,
+  $membertype = null,
+  $firstname = null,
+  $lastname = null,
+  $page = 1
+);
+```
