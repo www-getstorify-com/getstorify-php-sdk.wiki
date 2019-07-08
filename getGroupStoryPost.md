@@ -48,7 +48,7 @@ $groupStoryPostsResult = $GetStorifyObj->getGroupStoryPost(
 
 ## Fetch posts of a group story by type of the post
 
-Pass the `posttype` to fetch posts of a group story by type.
+Pass the `posttype` to fetch posts of a group story by post type.
 
 Following values can be used for `posttype`.
 
@@ -72,4 +72,12 @@ Following values can be used for `posttype`.
 * DOCUMENT_XLS
 * DOCUMENT_XLSX
 
-
+```php
+$groupStoryPostsResult = $GetStorifyObj->getGroupStoryPost(
+  $storyid = "gsStory1",
+  $groupid = "gsGroup1",
+  $grouphandle = null,
+  $postid = null,
+  $posttype = "IMAGE"
+);
+```
