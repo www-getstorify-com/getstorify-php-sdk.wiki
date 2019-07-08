@@ -105,6 +105,6 @@ On error the GS server will send the following response.
   "status": "error",
   "code": ERROR_CODE,
   "message": ERROR_MESSAGE,
-  "error": ERROR
+  "error": ERROR_DATA
 }
 ```
