@@ -1,0 +1,1 @@
+Welcome to the documentation of getStorify PHP SDK API version 1.x.
