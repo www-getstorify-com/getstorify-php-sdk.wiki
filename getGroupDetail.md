@@ -29,11 +29,11 @@ Pass the `grouphandle` to fetch the details of a group.
 
 Note! The group must be PUBLIC.
 
+You can pass group handle to `groupid` and `grouphandle` parameters and GS (GetStorify) server will fetch the group by handle.
+
 ### Example
 
 Fetching the details of a group having handle `gsGHandle`.
-
-Note! You can pass group handle to `groupid` and `grouphandle` parameters and GS (GetStorify) server will fetch the group by handle.
 
 ```php
 $postResult = $GetStorifyObj->getGroupDetail(
