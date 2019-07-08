@@ -1,5 +1,3 @@
-The server will give you the following responses.
-
 ## Success response
 
 On success the GS (GetStorify) server will send the following response.
