@@ -25,6 +25,21 @@ On error the GS server will send the following response.
 }
 ```
 
+## Success: Access token
+
+```JSON
+{
+  "status": "success",
+  "code": 200,
+  "success": {
+    "appid": "123",
+    "userid": "gs123",
+    "domain": "https://example.com",
+    "accesstoken": "abcdef1234567890fedcba"
+  }
+}
+```
+
 ## Error: No match found
 
 If you are trying to fetch data that does not exists then you will get the following error.
