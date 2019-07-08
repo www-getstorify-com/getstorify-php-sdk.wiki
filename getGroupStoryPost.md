@@ -46,4 +46,30 @@ $groupStoryPostsResult = $GetStorifyObj->getGroupStoryPost(
 );
 ```
 
+## Fetch posts of a group story by type of the post
+
+Pass the `posttype` to fetch posts of a group story by type.
+
+Following values can be used for `posttype`.
+
+* IMAGE
+* IMAGE_GIF
+* TEXT
+* VIDEO
+* AUDIO
+* LOCATION
+* SOCIAL_YOUTUBE
+* SOCIAL_TWITTER
+* SOCIAL_INSTAGRAM
+* SOCIAL_URL
+* HASHTAG
+* DOCUMENT_TEXT
+* DOCUMENT_PDF
+* DOCUMENT_DOC
+* DOCUMENT_DOCX
+* DOCUMENT_PPT
+* DOCUMENT_PPTX
+* DOCUMENT_XLS
+* DOCUMENT_XLSX
+
 
