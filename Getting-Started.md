@@ -1,10 +1,12 @@
-Welcome to the documentation of getStorify PHP SDK API version 1.x.
+Welcome to the documentation of getStorify PHP SDK.
 
-## Getting Started
+## Setup
 
 Unzip the downloaded PHP SDK zip file and take the SDK directory and put it in your project.
 
 SDK directory name: `GetStorify`
+
+Note! You can download the latest release [here](https://github.com/www-getstorify-com/getstorify-php-sdk/releases).
 
 Your project file structure may look like the following after including the GetStorify directory.
 
