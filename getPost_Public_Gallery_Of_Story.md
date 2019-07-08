@@ -68,3 +68,30 @@ $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
 );
 ```
 
+### Fetch posts by post type
+
+Pass the `posttype` value to fetch posts by their post type.
+
+The `posttype` parameter can take the following values.
+
+* IMAGE
+* IMAGE_GIF
+* TEXT
+* VIDEO
+* AUDIO
+* LOCATION
+* SOCIAL_YOUTUBE
+* SOCIAL_TWITTER
+* SOCIAL_INSTAGRAM
+* SOCIAL_URL
+* HASHTAG
+* DOCUMENT_TEXT
+* DOCUMENT_PDF
+* DOCUMENT_DOC
+* DOCUMENT_DOCX
+* DOCUMENT_PPT
+* DOCUMENT_PPTX
+* DOCUMENT_XLS
+* DOCUMENT_XLSX
+
+
