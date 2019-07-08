@@ -24,4 +24,34 @@ $storyLocationResult = $GetStorifyObj->getStoryLocation(
 );
 ```
 
+## Fetch story locations page wise
+
+By default, each page will hold max 10 records. So, page 1 will return first 10 location data of a story. Page 2 will return the next 10 and so on.
+
+### Example
+
+Fetching page 1.
+
+```php
+$storyLocationResult = $GetStorifyObj->getStoryLocation(
+  $storyid = "gsStory1",
+  $page = 1
+);
+```
+
+## Fetch story locations with page limit
+
+Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$storyLocationResult = $GetStorifyObj->getStoryLocation(
+  $storyid = "gsStory1",
+  $page = 1,
+  $pagelimit = 5
+);
+```
 
