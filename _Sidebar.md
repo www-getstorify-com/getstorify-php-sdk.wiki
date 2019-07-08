@@ -28,3 +28,4 @@
 
 #### Gallery
 * [getPost_Public_Gallery_Of_Story](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getPost_Public_Gallery_Of_Story)
+* [getPost_Public_Gallery_Of_GroupStory](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getPost_Public_Gallery_Of_GroupStory)
