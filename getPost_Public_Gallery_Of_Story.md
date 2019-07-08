@@ -13,7 +13,7 @@ getPost_Public_Gallery_Of_Story - This method will fetch the story posts to crea
 
 ## Fetch posts
 
-If you call the `getPost_Public_Gallery_Of_Story()` without any parameter then it will fetch PUBLISHED posts of PUBLISHED stories and of any type like IMAGE, VIDEO, TEXT, etc.
+If you call the `getPost_Public_Gallery_Of_Story()` without any parameter then it will fetch all your PUBLISHED posts of PUBLISHED stories and of any type like IMAGE, VIDEO, TEXT, etc.
 
 ```php
 $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story();
@@ -21,7 +21,7 @@ $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story();
 
 ## Fetch posts of a story
 
-Pass the `storyid` to fetch posts of a given story.
+Pass the `storyid` to fetch posts of a given story that belongs to you.
 
 ### Example
 
