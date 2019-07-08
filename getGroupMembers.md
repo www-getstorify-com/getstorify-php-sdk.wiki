@@ -117,3 +117,23 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
   $page = 1
 );
 ```
+
+## Fetch group members with page limit
+
+Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
+  $groupid = "gsGroup1",
+  $memberid = null,
+  $membertype = null,
+  $firstname = null,
+  $lastname = null,
+  $page = 1,
+  $pagelimit = 5
+);
+```
