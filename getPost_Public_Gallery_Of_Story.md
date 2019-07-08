@@ -19,8 +19,38 @@ If you call the `getPost_Public_Gallery_Of_Story()` without any parameter then i
 $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story();
 ```
 
+## Fetch posts of a story
 
+Pass the `storyid` to fetch posts of a given story.
 
+### Example
+
+Fetch posts of story having id `gsStory1`.
+
+Note! This will fetch all types of posts.
+
+```php
+$galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
+  $storyid = "gsStory1"
+);
+```
+
+## Fetch posts of a story belonging to other users
+
+Pass the `story_userid` to fetch the posts from stories that belongs to other users.
+
+Note! Only PUBLISHED posts from PUBLISHED stories will be fetched.
+
+### Example
+
+Fetch story posts that belong to user `gsUser1`.
+
+```php
+$galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
+  $storyid = null,
+  $story_userid = "gsUser1"
+);
+```
 
 
 
