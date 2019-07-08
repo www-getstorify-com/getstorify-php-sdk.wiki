@@ -1,2 +1,7 @@
-SDK Methods
+### [Home](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki)
+
+### [API v1.x](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/API-v1.x)
+
+### SDK API Methods
 * [getUserDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getUserDetail)
+* [getStory](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getStory)
