@@ -122,5 +122,5 @@ If you are trying to fetch data that is not present then you will get the follow
 }
 ```
 
-Note! If you fetch for a story by id that does not exists then you will get the above error.
+Note! If you request for a story by id that does not exists then you will get the above error.
 
