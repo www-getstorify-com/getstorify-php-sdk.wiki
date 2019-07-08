@@ -11,7 +11,7 @@
 [Response from server](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Response-from-server)
 
 #### Access Token
-*[getAccessToken](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getAccessToken)
+* [getAccessToken](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getAccessToken)
 
 #### User
 * [getUserDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getUserDetail)
