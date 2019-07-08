@@ -40,4 +40,18 @@ $postResult = $GetStorifyObj->getPost(
 );
 ```
 
+## Fetch story posts page wise
 
+By default, each page will hold max 10 records. So, page 1 will return first 10 posts of a story. Page 2 will return the next 10 posts of a story and so on.
+
+### Example
+
+Fetching page 1.
+
+```php
+$postResult = $GetStorifyObj->getPost(
+  $storyid,
+  $postid,
+  $page = 1
+);
+```
