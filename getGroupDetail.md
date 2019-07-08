@@ -38,6 +38,7 @@ Note! You can pass group handle to `groupid` and `grouphandle` parameters and GS
 ```php
 $postResult = $GetStorifyObj->getGroupDetail(
   $groupid = "gsGHandle",
-  $grouphandle = "gsGHandle
+  $grouphandle = "gsGHandle"
 );
 ```
+
