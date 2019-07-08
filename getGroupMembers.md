@@ -81,3 +81,21 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
 );
 ```
 
+## Fetch group members by last name
+
+Pass the `lastname` to fetch group members by their last name.
+
+### Example
+
+Fetch all members having last name `Doe` of a group having id `gsGroup1`.
+
+```php
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
+  $groupid = "gsGroup1",
+  $memberid = null,
+  $membertype = null,
+  $firstname = null,
+  $lastname = "Doe"
+);
+```
+
