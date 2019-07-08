@@ -25,3 +25,6 @@
 * [getGroupStories](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStories)
 * [getGroupStories_PrevNextStories](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStories_PrevNextStories)
 * [getGroupStoryPost](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStoryPost)
+
+#### Gallery
+* [getPost_Public_Gallery_Of_Story](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getPost_Public_Gallery_Of_Story)
