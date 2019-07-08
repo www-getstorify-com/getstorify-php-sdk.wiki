@@ -24,10 +24,10 @@ The following code is written inside `index.php` file.
 <?php
 require_once __DIR__ . '/GetStorify/autoload.php';
 
-// Replace the credentials with your credentials.
-define('GETSTORIFY_API_SERVICE_AUTH_APPID', '123');
-define('GETSTORIFY_API_SERVICE_AUTH_USERID', 'gs123');
-define('GETSTORIFY_API_SERVICE_AUTH_APPTOKEN', 'abc123def');
+// Fill in your credentials here.
+define('GETSTORIFY_API_SERVICE_AUTH_APPID', 'your_app_id');
+define('GETSTORIFY_API_SERVICE_AUTH_USERID', 'your_user_id');
+define('GETSTORIFY_API_SERVICE_AUTH_APPTOKEN', 'your_app_token');
 
 // create object
 $GetStorifyObj = new \GetStorify\GetStorify(
