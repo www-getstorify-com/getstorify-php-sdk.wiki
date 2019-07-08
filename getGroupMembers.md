@@ -11,3 +11,17 @@ getGroupMembers - This method will fetch the public details of the members of a 
 * lastname
 * page
 * pagelimit
+
+## Fetch members of a group
+
+Pass the `groupid` to fetch the members of a group.
+
+### Example
+
+Fetch members of a group having id `gsGroup1`.
+
+```php
+$storyResult = $GetStorifyObj->getGroupMembers(
+  $groupid = "gsGroup1"
+);
+```
