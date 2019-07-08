@@ -90,7 +90,7 @@ Use the `accesstoken` sent by the server to make API requests.
 
 On success the GS (GetStorify) server will send the following response.
 
-```JSON
+```
 {
   "status": "success",
   "code": 200,
@@ -100,11 +100,11 @@ On success the GS (GetStorify) server will send the following response.
 
 On error the GS server will send the following response.
 
-```JSON
+```
 {
   "status": "error",
-  "code": ERR_CODE,
-  "message": ERR_MESSAGE,
+  "code": ERROR_CODE,
+  "message": ERROR_MESSAGE,
   "error": ERROR
 }
 ```
