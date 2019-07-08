@@ -1,6 +1,6 @@
 Welcome to the documentation of getStorify PHP SDK API version 1.x.
 
-### Getting Started
+## Getting Started
 
 Unzip the downloaded PHP SDK zip file and take the SDK directory and put it in your project.
 
@@ -22,7 +22,7 @@ Your project file structure may look like the following after including the GetS
  +-- index.php
 ```
 
-### Create API Service Credentials
+## Create API Service Credentials
 
 Steps to create API Service credentials.
 
@@ -34,7 +34,7 @@ Steps to create API Service credentials.
 
 You are now ready to use the credentials.
 
-### Creating GS object
+## Creating GS object
 
 Let's say we want to use the API methods provided by the SDK in the `index.php` file.
 
@@ -86,7 +86,7 @@ On success, you will get the following response.
 
 The `accesstoken` sent by the server will be used to make API requests.
 
-### Response
+## Response
 
 On success the GS (GetStorify) server will send the following response.
 
