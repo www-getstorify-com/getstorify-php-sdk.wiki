@@ -62,7 +62,7 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
   $memberid = null,
   $membertype = "ADMIN"
 );
-``
+```
 
 ## Fetch group members by first name
 
