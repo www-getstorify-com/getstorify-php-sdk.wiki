@@ -84,7 +84,7 @@ On success, you will get the following response.
 }
 ```
 
-Use the `accesstoken` sent by the server to make API requests.
+The `accesstoken` sent by the server will be used to make API requests.
 
 ### Response
 
