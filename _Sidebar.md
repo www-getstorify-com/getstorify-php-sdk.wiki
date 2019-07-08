@@ -1,6 +1,10 @@
-### [Home](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki)
+### Project Wiki
 
-### [API v1.x](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/API-v1.x)
+* [Home](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki)
+
+### API
+
+* [API v1.x](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/API-v1.x)
 
 ### SDK API Methods
 
