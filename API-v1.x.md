@@ -108,3 +108,19 @@ On error the GS server will send the following response.
   "error": ERROR_DATA
 }
 ```
+
+## Error: No match found
+
+If you are trying to fetch data that is not present then you will get the following error message.
+
+```JSON
+{
+  "status": "error",
+  "code": 60002,
+  "message": "No match found",
+  "error": "No match found"
+}
+```
+
+Note! If you fetch for a story by id that does not exists then you will get the above error.
+
