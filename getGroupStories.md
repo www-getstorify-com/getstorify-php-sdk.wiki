@@ -53,3 +53,20 @@ $groupStoriesResult = $GetStorifyObj->getGroupStories(
   $page = 1
 );
 ```
+
+## Fetch group stories with page limit
+
+Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$groupStoriesResult = $GetStorifyObj->getGroupStories(
+  $groupid = "gsGroup1",
+  $storyid = null,
+  $page = 1,
+  $pagelimit = 5
+);
+```
