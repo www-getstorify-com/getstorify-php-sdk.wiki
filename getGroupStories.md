@@ -38,6 +38,18 @@ $groupStoriesResult = $GetStorifyObj->getGroupStories(
 );
 ```
 
+## Fetch group stories page wise
 
+By default, each page will hold max 10 records. So, page 1 will return first 10 stories of a group. Page 2 will return the next 10 stories and so on.
 
+### Example
 
+Fetching page 1.
+
+```php
+$groupStoriesResult = $GetStorifyObj->getGroupStories(
+  $groupid = "gsGroup1",
+  $storyid = null,
+  $page = 1
+);
+```
