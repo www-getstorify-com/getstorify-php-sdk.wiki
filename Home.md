@@ -8,24 +8,6 @@ getStorify PHP SDK helps you use your content from getStorify platform to build 
 
 Filename: `GetStorify.zip`
 
-### Getting Started
+### Documentations
 
-Unzip the downloaded PHP SDK zip file and take the SDK directory and put it in your project.
-
-SDK directory name: `GetStorify`
-
-Your project file structure may look like the following after including the GetStorify directory.
-
-```
-/myproject
- |
- +-- GetStorify
- |   |
- |   +-- autoload.php
- |   |
- |   +-- GetStorify.php
- |   |
- |   +-- more files and directories
- |
- +-- index.php
-```
+[API v1.x]()
