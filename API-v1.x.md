@@ -63,26 +63,3 @@ $GetStorifyObj = new \GetStorify\GetStorify(
 );
 ```
 
-Get the access token.
-
-```php
-$accessTokenResult = $GetStorifyObj->getAccessToken();
-```
-
-On success, you will get the following response.
-
-```JSON
-{
-  "status": "success",
-  "code": 200,
-  "success": {
-    "appid": "123",
-    "userid": "gs123",
-    "domain": "https://example.com",
-    "accesstoken": "abcdef1234567890fedcba"
-  }
-}
-```
-
-The `accesstoken` sent by the server will be used to make API requests.
-
