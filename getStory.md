@@ -2,7 +2,7 @@
 
 getStory - This will fetch stories of the user.
 
-### Parameters:
+## Parameters:
 
 * storeid
 * storystatusin
@@ -10,11 +10,11 @@ getStory - This will fetch stories of the user.
 * page
 * pagelimit
 
-### Fetch specific story
+## Fetch specific story
 
 Pass the `storyid` to fetch a specific story.
 
-#### Example
+### Example
 
 Fetch story having id `gsStory1`.
 
@@ -24,11 +24,11 @@ $storyResult = $GetStorifyObj->getStory(
 );
 ```
 
-### Fetch stories page wise
+## Fetch stories page wise
 
 By default, each `page` will hold max 10 records. So, page 1 will return first 10 stories. Page 2 will return the next 10 stories and so on.
 
-#### Example: Fetching page 1.
+### Example: Fetching page 1.
 
 ```php
 $storyResult = $GetStorifyObj->getStory(
@@ -37,11 +37,11 @@ $storyResult = $GetStorifyObj->getStory(
 );
 ```
 
-### Fetch stories with page limit
+## Fetch stories with page limit
 
 Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
 
-#### Example: Fetching 5 records per page.
+### Example: Fetching 5 records per page.
 
 ```php
 $storyResult = $GetStorifyObj->getStory(
@@ -51,7 +51,7 @@ $storyResult = $GetStorifyObj->getStory(
 );
 ```
 
-### Fetch story by story status
+## Fetch story by story status
 
 Pass the `storystatusin` to fetch stories based on the story status.
 
@@ -62,7 +62,7 @@ Following are the allowed values.
 * PUBLISHED – to fetch published stories.
 * GROUP_STORY – to fetch group stories.
 
-#### Example: Fetching stories having story status as PUBLISHED or GROUP_STORY.
+### Example: Fetching stories having story status as PUBLISHED or GROUP_STORY.
 
 ```php
 $storyResult = $GetStorifyObj->getStory(
@@ -73,13 +73,13 @@ $storyResult = $GetStorifyObj->getStory(
 );
 ```
 
-### Fetch stories by category
+## Fetch stories by category
 
 To fetch stories by categories pass the `category` parameter.
 
 It takes array of category ids.
 
-#### Example: Fetching stories having category id 1 or 2 or 3.
+### Example: Fetching stories having category id 1 or 2 or 3.
 
 ```php
 $storyResult = $GetStorifyObj->getStory(
