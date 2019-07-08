@@ -10,4 +10,4 @@ Filename: `GetStorify.zip`
 
 ### Documentations
 
-[API v1.x]()
+[API v1.x](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/API-v1.x)
