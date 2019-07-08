@@ -5,7 +5,7 @@
 * [Response from server](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Response-from-server)
 * [Sample Code](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Sample-Code)
 
-### SDK API Methods
+### API Methods
 
 #### Access Token
 * [getAccessToken](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getAccessToken)
