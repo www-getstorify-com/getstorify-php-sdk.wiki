@@ -2,10 +2,9 @@
 
 * [Home](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki)
 * [Getting Started](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Getting-Started)
+* [Response from server](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Response-from-server)
 
 ### SDK API Methods
-
-[Response from server](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Response-from-server)
 
 #### Access Token
 * [getAccessToken](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getAccessToken)
