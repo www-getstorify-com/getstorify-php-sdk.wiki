@@ -24,6 +24,27 @@ $storyLocationResult = $GetStorifyObj->getStoryLocation(
 );
 ```
 
+### Sample response
+
+```JSON
+{
+  "status": "success",
+  "code": 200,
+  "success": {
+    "userid": "gsUser1",
+    "storyid": "gsStory1",
+    "locationdata": [
+      {
+        "latitude": "12.38568592",
+        "longitude": "98.80543518",
+        "timestamp": "1508095993",
+        "id": "45122"
+      }
+    ]
+  }
+}
+```
+
 ## Fetch story locations page wise
 
 By default, each page will hold max 10 records. So, page 1 will return first 10 location data of a story. Page 2 will return the next 10 and so on.
