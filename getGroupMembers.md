@@ -99,7 +99,7 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
 );
 ```
 
-### Fetch group members page wise
+## Fetch group members page wise
 
 By default, each page will hold max 10 records. So, page 1 will return first 10 members of a group. Page 2 will return the next 10 stories and so on.
 
