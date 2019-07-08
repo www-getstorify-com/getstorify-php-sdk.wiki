@@ -44,4 +44,45 @@ Inside the `index.php` file include the `autoload.php` file from the GetStorify 
 require_once __DIR__ . '/GetStorify/autoload.php';
 ```
 
+Create the credentials constants for your UserID, AppID and AppToken.
+
+```php
+define('GETSTORIFY_API_SERVICE_AUTH_APPID', '123');
+define('GETSTORIFY_API_SERVICE_AUTH_USERID', 'gs123');
+define('GETSTORIFY_API_SERVICE_AUTH_APPTOKEN', 'abc123def');
+```
+
+Create object of the GetStorify class using your credentials.
+
+```php
+// create object
+$GetStorifyObj = new \GetStorify\GetStorify(
+    GETSTORIFY_API_SERVICE_AUTH_APPID,
+    GETSTORIFY_API_SERVICE_AUTH_USERID,
+    GETSTORIFY_API_SERVICE_AUTH_APPTOKEN
+);
+```
+
+Get the access token.
+
+```php
+$accessTokenResult = $GetStorifyObj->getAccessToken();
+```
+
+On success, you will get the following response.
+
+```JSON
+{
+  "status": "success",
+  "code": 200,
+  "success": {
+    "appid": "123",
+    "userid": "gs123",
+    "domain": "https://example.com",
+    "accesstoken": "abcdef1234567890fedcba"
+  }
+}
+```
+
+Use the `accesstoken` sent by the server to make API requests.
 
