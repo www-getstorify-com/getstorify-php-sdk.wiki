@@ -10,6 +10,18 @@ getStory - This will fetch stories of the user.
 * page
 * pagelimit
 
+## Fetch stories
+
+Just call the `getStory()` method.
+
+Note! You will get first few stories from your account on getStorify.
+
+### Example
+
+```php
+$storyResult = $GetStorifyObj->getStory();
+```
+
 ## Fetch specific story
 
 Pass the `storyid` to fetch a specific story.
