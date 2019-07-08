@@ -38,7 +38,7 @@ $storyLocationResult = $GetStorifyObj->getStoryLocation(
         "latitude": "12.38568592",
         "longitude": "98.80543518",
         "timestamp": "1508095993",
-        "id": "45122"
+        "id": "1"
       }
     ]
   }
