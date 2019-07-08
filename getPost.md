@@ -9,9 +9,11 @@ getPost - This method will fetch the posts of a story.
 * page
 * pagelimit
 
-## Fetch all posts of a story
+## Fetch posts of a story
 
 Pass the `storyid` to fetch the posts of a story.
+
+Note! Only PUBLISHED posts are fetched.
 
 ### Example
 
