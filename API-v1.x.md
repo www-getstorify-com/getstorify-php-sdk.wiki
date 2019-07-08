@@ -34,5 +34,14 @@ Steps to create API Service credentials.
 
 You are now ready to use the credentials.
 
+### Creating GS object
+
+Let's say we want to use the API methods provided by the SDK in the `index.php` file.
+
+Inside the `index.php` file include the `autoload.php` file from the GetStorify SDK directory.
+
+```php
+require_once __DIR__ . '/GetStorify/autoload.php';
+```
 
 
