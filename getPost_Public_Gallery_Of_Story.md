@@ -68,7 +68,7 @@ $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
 );
 ```
 
-### Fetch posts by post type
+## Fetch posts by post type
 
 Pass the `posttype` value to fetch posts by their post type.
 
@@ -94,4 +94,15 @@ The `posttype` parameter can take the following values.
 * DOCUMENT_XLS
 * DOCUMENT_XLSX
 
+### Example
 
+Fetch all IMAGE posts.
+
+```php
+$galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
+  $storyid = null,
+  $story_userid = null,
+  $postid = null,
+  $posttype = "IMAGE"
+);
+```
