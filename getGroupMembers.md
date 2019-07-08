@@ -41,3 +41,25 @@ $groupMembersResult = $GetStorifyObj->getGroupMembers(
 );
 ```
 
+## Fetch group members by membership type
+
+Pass `membertype` to fetch members based on membership type.
+
+Note! `membertype` can take the following values
+
+* CREATOR
+* ADMIN
+* MEMBER
+* GUEST
+
+### Example
+
+Fetch all ADMIN of a group having id `gsGroup1`.
+
+```php
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
+  $groupid = "gsGroup1",
+  $memberid = null,
+  $membertype = "ADMIN"
+);
+``
