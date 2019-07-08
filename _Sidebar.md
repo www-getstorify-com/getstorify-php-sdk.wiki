@@ -23,3 +23,4 @@
 * [getGroupDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupDetail)
 * [getGroupMembers](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupMembers)
 * [getGroupStories](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStories)
+* [getGroupStories_PrevNextStories](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStories_PrevNextStories)
