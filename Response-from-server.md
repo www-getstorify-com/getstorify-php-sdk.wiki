@@ -1,6 +1,6 @@
 The server will give you the following responses.
 
-## Response structure
+## Success response
 
 On success the GS (GetStorify) server will send the following response.
 
@@ -11,6 +11,8 @@ On success the GS (GetStorify) server will send the following response.
   "success": SUCCESS_DATA
 }
 ```
+
+## Error response
 
 On error the GS server will send the following response.
 
