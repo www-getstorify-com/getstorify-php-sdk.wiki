@@ -52,5 +52,19 @@ $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
 );
 ```
 
+## Fetch specific post of a story
 
+Pass the `postid` to fetch specific post of a story.
+
+### Example
+
+Fetch post having id `gsPost1` that belong to the user `story_userid` and story `gsStory1`.
+
+```php
+$galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
+  $storyid = "gsStory1",
+  $story_userid = "gsUser1",
+  $postid = "gsPost1"
+);
+```
 
