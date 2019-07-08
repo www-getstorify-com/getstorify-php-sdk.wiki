@@ -21,7 +21,7 @@ Pass the `groupid` to fetch the members of a group.
 Fetch members of a group having id `gsGroup1`.
 
 ```php
-$storyResult = $GetStorifyObj->getGroupMembers(
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
   $groupid = "gsGroup1"
 );
 ```
@@ -35,7 +35,7 @@ Pass the `memberid` to fetch specific member of a group.
 Fetch member having id `gsGMember1` of a group having id `gsGroup1`.
 
 ```php
-$storyResult = $GetStorifyObj->getGroupMembers(
+$groupMembersResult = $GetStorifyObj->getGroupMembers(
   $groupid = "gsGroup1",
   $memberid = "gsGMember1`
 );
