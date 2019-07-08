@@ -8,6 +8,8 @@
 
 ### SDK API Methods
 
+[Response from server](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/Response-from-server)
+
 #### User
 * [getUserDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getUserDetail)
 
