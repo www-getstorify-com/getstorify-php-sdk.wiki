@@ -5,3 +5,4 @@
 ### SDK API Methods
 * [getUserDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getUserDetail)
 * [getStory](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getStory)
+* [getPost](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getPost)
