@@ -10,3 +10,4 @@
 * [getPostLocation](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getPostLocation)
 * [getGroupDetail](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupDetail)
 * [getGroupMembers](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupMembers)
+* [getGroupStories](https://github.com/www-getstorify-com/getstorify-php-sdk/wiki/getGroupStories)
