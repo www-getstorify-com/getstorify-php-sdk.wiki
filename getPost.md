@@ -55,3 +55,20 @@ $postResult = $GetStorifyObj->getPost(
   $page = 1
 );
 ```
+
+## Fetch story posts with page limit
+
+Pre page can have max 10 records. Pass the `pagelimit` to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$postResult = $GetStorifyObj->getPost(
+  $storyid,
+  $postid,
+  $page = 1,
+  $pagelimit = 5
+);
+```
