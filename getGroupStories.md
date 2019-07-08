@@ -23,3 +23,21 @@ $groupStoriesResult = $GetStorifyObj->getGroupStories(
 );
 ```
 
+## Fetch story of a group by id
+
+Pass the `storyid` to fetch specific story of a group.
+
+### Example
+
+Fetch story having id `gsStory1` of a group having id `gsGroup1`.
+
+```php
+$groupStoriesResult = $GetStorifyObj->getGroupStories(
+  $groupid = "gsGroup1",
+  $storyid = "gsStory1"
+);
+```
+
+
+
+
