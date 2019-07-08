@@ -5,5 +5,5 @@ getUserDetail - This method will fetch the user detail.
 ### Example:
 
 ```php
-$storyResult = $GetStorifyObj->getUserDetail();
+$userResult = $GetStorifyObj->getUserDetail();
 ```
