@@ -9,6 +9,7 @@ getPost_Public_Gallery_Of_GroupStory - This method will fetch posts from group s
 * story_userid
 * postid
 * posttype
+* storycategory
 * page
 * pagelimit
 
