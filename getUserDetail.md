@@ -2,7 +2,7 @@
 
 getUserDetail - This method will fetch the user detail.
 
-### Example:
+### Example
 
 ```php
 $userResult = $GetStorifyObj->getUserDetail();
