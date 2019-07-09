@@ -28,7 +28,7 @@ Your project file structure may look like the following after including the GetS
 
 Steps to create API Service credentials.
 
-1. Login to your getStorify account and go to the Settings page.
+1. Login to your [getStorify](https://getstorify.com) account and go to the Settings page.
 2. Select API Service from the sidebar and click on CREATE APP button.​
 3. Fill in your website details and click the CREATE button to get your app credentials for your website.​
 4. When the credential is successfully created, click the MANAGE button to get your credentials values.
