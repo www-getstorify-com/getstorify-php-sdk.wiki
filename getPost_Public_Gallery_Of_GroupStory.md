@@ -29,3 +29,17 @@ $galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupS
 );
 ```
 
+## Fetch posts of a specific story of a group
+
+Pass the `storyid` to fetch posts of a specific story of a group.
+
+### Example
+
+Fetch posts of a story having id `gsStory1` of a group having id `gsGroup1`.
+
+```php
+$galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupStory(
+  $groupid = "gsGroup1",
+  $storyid = "gsStory1"
+);
+```
