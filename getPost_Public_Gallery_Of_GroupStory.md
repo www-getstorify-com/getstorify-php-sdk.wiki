@@ -119,5 +119,23 @@ $galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupS
 );
 ```
 
+## Fetch posts page wise
+
+By default, each page will hold max 10 records. So, page 1 will return first 10 posts. Page 2 will return the next 10 stories and so on.
+
+### Example
+
+Fetching page 1.
+
+```php
+$galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupStory(
+  $groupid = "gsGroup1",
+  $storyid = null,
+  $story_userid = null,
+  $postid = null,
+  $posttype = "IMAGE",
+  $page = 1
+);
+```
 
 
