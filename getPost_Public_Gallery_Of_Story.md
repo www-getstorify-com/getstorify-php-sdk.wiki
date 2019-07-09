@@ -8,6 +8,7 @@ getPost_Public_Gallery_Of_Story - This method will fetch the story posts to crea
 * story_userid
 * postid
 * posttype
+* storycategory
 * page
 * pagelimit
 
