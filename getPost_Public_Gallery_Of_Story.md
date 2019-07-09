@@ -144,3 +144,25 @@ $galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
   $pagelimit = 5
 );
 ```
+
+## Fetch posts by story category
+
+Pass the `storycategory` to fetch posts of stories that have the categories.
+
+Note! The `storycategory` parameter will take an array of ids like [1,2,3].
+
+### Example
+
+Fetch posts of stories that have story category ids 1 or 2 or 3.
+
+```php
+$galleryStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_Story(
+  $storyid = null,
+  $story_userid = null,
+  $postid = null,
+  $posttype = "IMAGE",
+  $page = 1,
+  $pagelimit = 10,
+  $storycategory = [1,2,3]
+);
+```
