@@ -138,4 +138,22 @@ $galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupS
 );
 ```
 
+## Fetch posts with page limit
 
+Pre page can have max 10 records. Pass the pagelimit to control the total records fetched per page.
+
+### Example
+
+Fetching 5 records per page.
+
+```php
+$galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupStory(
+  $groupid = "gsGroup1",
+  $storyid = null,
+  $story_userid = null,
+  $postid = null,
+  $posttype = "IMAGE",
+  $page = 1,
+  $pagelimit = 5
+);
+```
