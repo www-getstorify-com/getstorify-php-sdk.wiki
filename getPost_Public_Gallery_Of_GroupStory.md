@@ -43,3 +43,21 @@ $galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupS
   $storyid = "gsStory1"
 );
 ```
+
+## Fetch posts of a story of a group that belonging to a specific user
+
+Pass the `story_userid` to fetch the posts from stories that belongs to a specific user.
+
+Note! Only PUBLISHED posts will be fetched.
+
+### Example
+
+Fetch posts from stories that belongs to a user having id `gsUser1`.
+
+```php
+$galleryGroupStoryPostsResult = $GetStorifyObj->getPost_Public_Gallery_Of_GroupStory(
+  $groupid = "gsGroup1",
+  $storyid = "gsStory1",
+  $story_userid = "gsUser1"
+);
+```
